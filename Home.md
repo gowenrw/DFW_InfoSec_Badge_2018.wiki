@@ -40,3 +40,11 @@ Here is an image of the breadboard connectivity that I used for testing the circ
 
 I will post updates here as I have them.
 
+### Prototypes Have Arrived
+
+The prototypes have arrived and testing so far looks good.
+
+Here is a gif of the board in action
+![Prototype Gif](https://github.com/gowenrw/DFW_InfoSec_Badge_2018/blob/master/prototype-images/20180618_192716.gif)
+
+More images of the prototype are in the repository under prototype-images.
