@@ -48,3 +48,11 @@ Here is a gif of the board in action
 ![Prototype Gif](https://github.com/gowenrw/DFW_InfoSec_Badge_2018/blob/master/prototype-images/20180618_192716.gif)
 
 More images of the prototype are in the repository under prototype-images.
+
+### Updated the Badge Financials
+
+I created a badge financials page that explains all the expenses, the selling price points, and the goal for our non-profit.
+
+[Badge Financials](https://github.com/gowenrw/DFW_InfoSec_Badge_2018/blob/master/Financials.md)
+
+
